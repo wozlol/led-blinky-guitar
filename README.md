@@ -17,3 +17,7 @@ SparkFun Pro Micro or Arduino Leonardo.
 ## Write-Up
 
 Photos, video and the full story are on [woz.lol](https://woz.lol/led-blinky-guitar/).
+
+## License
+
+MIT, see [LICENSE](LICENSE).
